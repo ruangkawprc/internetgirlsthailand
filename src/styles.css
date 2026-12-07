@@ -236,10 +236,7 @@
 }
 
 @utility recap-surface {
-  background-color: var(--background);
-  background-image:
-    radial-gradient(ellipse at 0% 0%, color-mix(in oklab, var(--brand-pale) 80%, transparent), transparent 60%),
-    radial-gradient(ellipse at 100% 100%, color-mix(in oklab, var(--secondary) 60%, transparent), transparent 55%);
+  background-image: radial-gradient(ellipse 65% 50% at 50% 50%, color-mix(in oklab, var(--brand-pale) 85%, transparent), transparent 100%);
 }
 
 @utility section-fade-out {
