@@ -235,21 +235,6 @@
   box-shadow: 0 16px 50px -24px color-mix(in oklab, var(--brand-ink) 22%, transparent);
 }
 
-@utility recap-surface {
-  background-image: radial-gradient(ellipse 65% 50% at 50% 50%, color-mix(in oklab, var(--brand-pale) 85%, transparent), transparent 100%);
-}
-
-@utility section-fade-out {
-  &::after {
-    content: "";
-    position: absolute;
-    inset: auto 0 0;
-    height: 4rem;
-    pointer-events: none;
-    background-image: linear-gradient(to bottom, transparent, var(--background));
-  }
-}
-
 @utility float-slow {
   animation: float-slow 6s ease-in-out infinite;
 }
