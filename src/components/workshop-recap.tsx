@@ -2,7 +2,6 @@ import { useState } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
-import group from "@/assets/workshop-recap/group.jpg.asset.json";
 import community from "@/assets/workshop-recap/community.jpg.asset.json";
 import everydayAi from "@/assets/workshop-recap/everyday-ai.jpg.asset.json";
 import agentSession from "@/assets/workshop-recap/agent-session.jpg.asset.json";
@@ -10,7 +9,6 @@ import connections from "@/assets/workshop-recap/connections.jpg.asset.json";
 import welcome from "@/assets/workshop-recap/welcome.jpg.asset.json";
 
 const photos = [
-  { asset: group, alt: "The first Internet Girls Thailand workshop group", width: 1152, height: 768 },
   { asset: everydayAi, alt: "A speaker sharing AI for everyday life with workshop participants", width: 1152, height: 768 },
   { asset: connections, alt: "Workshop participants together with the Internet Girls Thailand sign", width: 1152, height: 768 },
   { asset: welcome, alt: "Internet Girls Thailand welcome sign at the workshop", width: 768, height: 960 },
