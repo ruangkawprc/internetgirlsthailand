@@ -28,7 +28,7 @@ export function WorkshopRecap() {
       <div className="mx-auto max-w-6xl">
         <div className="mx-auto max-w-4xl text-center">
           <p className="text-xs font-bold uppercase tracking-[0.3em] text-brand-dark">Event recap</p>
-          <h2 className="mt-4 font-display text-4xl leading-tight sm:text-6xl">GIRLS, COFFEE <em className="text-gradient">&amp; AI#1</em></h2>
+          <h2 className="mt-4 font-display text-4xl leading-tight lining-nums sm:text-6xl">GIRLS, COFFEE <em className="text-gradient">&amp; AI#1</em></h2>
           <p className="mt-5 text-lg font-semibold sm:text-2xl">AI for Everyday Life &amp; Build Your Own Agent</p>
         </div>
         <div className="mt-10 columns-1 gap-4 sm:columns-2 lg:columns-3">
