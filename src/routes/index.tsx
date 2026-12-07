@@ -205,7 +205,7 @@ function Index() {
       </section>
 
       {/* THAILAND */}
-      <section className="bg-page-gradient section-fade-out relative overflow-hidden px-5 pb-16 pt-24 sm:px-8 sm:pb-20 sm:pt-32">
+      <section className="bg-page-gradient section-fade-out relative overflow-hidden px-5 pb-10 pt-24 sm:px-8 sm:pb-12 sm:pt-32">
         <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-2">
           <div>
             <h2 className="font-display text-4xl leading-tight sm:text-6xl">Starting in Bangkok. <em className="text-gradient-light">Building across Thailand.</em></h2>
