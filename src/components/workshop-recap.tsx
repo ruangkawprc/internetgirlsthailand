@@ -23,7 +23,7 @@ export function WorkshopRecap() {
   const move = (direction: number) => setSelected((current) => current === null ? null : (current + direction + photos.length) % photos.length);
 
   return (
-    <section id="events" className="scroll-mt-24 px-5 py-24 sm:px-8 sm:py-32">
+    <section id="events" className="scroll-mt-24 px-5 py-12 sm:px-8 sm:py-16">
       <div className="recap-surface mx-auto max-w-6xl rounded-[2rem] border border-border/60 px-4 py-12 shadow-soft sm:rounded-[3rem] sm:px-12 sm:py-16">
         <div className="mx-auto max-w-4xl text-center">
           <div className="flex items-center justify-center gap-4">
