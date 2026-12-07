@@ -7,6 +7,9 @@ import everydayAi from "@/assets/workshop-recap/everyday-ai.jpg.asset.json";
 import agentSession from "@/assets/workshop-recap/agent-session.jpg.asset.json";
 import connections from "@/assets/workshop-recap/connections.jpg.asset.json";
 
+// Use the published Lovable origin so external deployments can serve CDN photos too.
+const photoUrl = (asset: { url: string }) => new URL(asset.url, "https://internetgirlsthailand.lovable.app").href;
+
 const photos = [
   { asset: community, alt: "A group photo from GIRLS, COFFEE & AI#1", width: 1152, height: 768 },
   { asset: everydayAi, alt: "A speaker sharing AI for everyday life with workshop participants", width: 1152, height: 768 },
@@ -27,17 +30,17 @@ export function WorkshopRecap() {
           <h2 className="mt-4 font-display text-4xl leading-tight lining-nums sm:text-6xl">GIRLS, COFFEE <em className="text-gradient">&amp; AI#1</em></h2>
           <p className="mt-5 text-lg font-semibold sm:text-2xl">AI for Everyday Life &amp; Build Your Own Agent</p>
         </div>
-        <div className="mt-10 columns-1 gap-4 sm:columns-2 lg:columns-3">
+        <div className="mx-auto mt-10 grid max-w-4xl grid-cols-1 justify-items-center gap-4 sm:grid-cols-2">
           {photos.map((item, index) => (
             <Button
               key={item.asset.asset_id}
               variant="ghost"
-              className="mb-4 block h-auto w-full break-inside-avoid overflow-hidden rounded-lg p-0 hover:bg-transparent"
+              className="block h-auto w-full overflow-hidden rounded-lg p-0 hover:bg-transparent"
               onClick={() => setSelected(index)}
               aria-label={`View photo ${index + 1}: ${item.alt}`}
               title="View photo"
             >
-              <img src={item.asset.url} alt={item.alt} width={item.width} height={item.height} loading="lazy" className="block h-auto w-full transition-opacity hover:opacity-90" />
+              <img src={photoUrl(item.asset)} alt={item.alt} width={item.width} height={item.height} loading="lazy" className="mx-auto block h-auto w-full transition-opacity hover:opacity-90" />
             </Button>
           ))}
         </div>
@@ -48,7 +51,7 @@ export function WorkshopRecap() {
           if (event.key === "ArrowRight") move(1);
         }}>
           <DialogTitle className="sr-only">GIRLS, COFFEE &amp; AI#1 workshop photos</DialogTitle>
-          {photo && <img src={photo.asset.url} alt={photo.alt} className="mx-auto max-h-[70svh] w-full object-contain" />}
+          {photo && <img src={photoUrl(photo.asset)} alt={photo.alt} className="mx-auto max-h-[70svh] w-full object-contain" />}
           <div className="flex items-center justify-between">
             <Button variant="outline" size="icon" onClick={() => move(-1)} aria-label="Previous photo" title="Previous photo"><ArrowLeft /></Button>
             <span className="text-sm text-muted-foreground">{selected === null ? 0 : selected + 1} / {photos.length}</span>
