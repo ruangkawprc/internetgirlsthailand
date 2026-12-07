@@ -9,5 +9,6 @@
 - [x] Full redesign per brief: hero, mission, what we do, Thailand map, events, FAQ, join.
 - [x] Change all white body text to black (gradient buttons stay white).
 - [x] Store waitlist signups in Lovable Cloud database (duplicate emails rejected server-side).
-- [ ] Send welcome email per signup (blocked: user must connect a sender domain via the email setup dialog).
+- [x] Retire on-site welcome email work after switching community signup to the external Google Form.
 - [x] Add sparse twinkling white sparkles to the hero gradient area.
+- [x] Replace the first-workshop signup with the event recap and six uploaded photos; verify desktop and mobile.

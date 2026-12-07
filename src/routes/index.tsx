@@ -4,17 +4,12 @@ import { useState } from "react";
 import asiaMap from "@/assets/asia-dot-map.png";
 import { Button } from "@/components/ui/button";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+import { WorkshopRecap } from "@/components/workshop-recap";
 
 const INSTAGRAM = "https://www.instagram.com/internetgirls.th/";
 const FACEBOOK = "https://www.facebook.com/internetgirlsthailand/";
 const PARTNER = "https://internet-girls-ai.vercel.app/";
 const JOIN_FORM = "https://docs.google.com/forms/d/e/1FAIpQLSehLE3ahjXMfMYyDBYsXzbYe0zMFIG-CWjy9L1hNFAk9VanMQ/viewform";
-const WORKSHOP_FORM = "https://docs.google.com/forms/d/e/1FAIpQLSe6uIIrV6ObRarmdlc9sglPe5tsdxsAMyv9Ay8j0iN-3Gtlkw/viewform";
-
-
-
-// Set to an event object to show it; null shows the "coming soon" state.
-const UPCOMING_EVENT: null | { name: string; description: string; date: string; href: string } = null;
 
 // Decorative country labels overlaid on the dotted Asia map (percent coordinates).
 // Thailand is most prominent; Philippines and Vietnam are secondary; the rest of
@@ -176,7 +171,7 @@ function Index() {
           </p>
           <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <Button asChild variant="brand" className={`${pillBtn} h-13`}><a href="#join">Join the community <ArrowRight /></a></Button>
-            <Button asChild variant="brandOutline" className={pillBtn}><a href="#events"><span className="text-gradient">See upcoming events</span></a></Button>
+            <Button asChild variant="brandOutline" className={pillBtn}><a href="#events"><span className="text-gradient">See event recap</span></a></Button>
           </div>
         </div>
       </section>
@@ -251,34 +246,7 @@ function Index() {
         </div>
       </section>
 
-      {/* EVENTS */}
-      <section id="events" className="scroll-mt-24 px-5 py-24 sm:px-8 sm:py-32">
-        <div className="mx-auto max-w-4xl text-center">
-          <p className="text-xs font-bold uppercase tracking-[0.3em] text-brand-dark">Upcoming event</p>
-          <h2 className="mt-4 font-display text-4xl sm:text-6xl">What's happening in <em className="text-gradient">Thailand?</em></h2>
-          <div className="mt-12 rounded-[2rem] border border-border bg-card p-8 text-left shadow-soft sm:p-12">
-            {UPCOMING_EVENT ? (
-              <>
-                <h3 className="font-display text-3xl">{UPCOMING_EVENT.name}</h3>
-                <p className="mt-3 leading-7 text-muted-foreground">{UPCOMING_EVENT.description}</p>
-                <div className="mt-6 flex flex-wrap gap-3 text-sm font-semibold">
-                  <span>📍 Bangkok</span><span>📅 {UPCOMING_EVENT.date}</span><span className="text-primary">Free · Beginner friendly</span>
-                </div>
-                <div className="mt-8 flex flex-wrap items-center gap-5">
-                  <Button asChild variant="brand" className={pillBtn}><a href={UPCOMING_EVENT.href}>Register <ArrowRight /></a></Button>
-                  <a href={INSTAGRAM} target="_blank" rel="noreferrer" className="font-semibold text-primary hover:underline">See all events →</a>
-                </div>
-              </>
-            ) : (
-              <div className="text-center">
-                <h3 className="font-display text-3xl italic sm:text-4xl">We're just getting started.</h3>
-                <p className="mx-auto mt-4 max-w-md leading-7 text-muted-foreground">Our first Internet Girls Thailand workshops and events are coming soon.</p>
-                <Button asChild variant="brand" className={`${pillBtn} mt-8`}><a href={WORKSHOP_FORM} target="_blank" rel="noreferrer">Sign up to our first workshop <ArrowRight /></a></Button>
-              </div>
-            )}
-          </div>
-        </div>
-      </section>
+      <WorkshopRecap />
 
       {/* FAQ */}
       <section id="faq" className="scroll-mt-24 px-5 pb-24 sm:px-8 sm:pb-32">

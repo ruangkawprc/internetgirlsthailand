@@ -10,3 +10,4 @@
 <!-- LOVABLE:END -->
 
 - Keep this as an intentionally minimal three-section landing page until more content is requested, so the brand can expand deliberately.
+- Keep event recap photos and their accessible image viewer in a dedicated frontend component using CDN asset pointers, so media stays out of the repository and the landing page stays focused.
