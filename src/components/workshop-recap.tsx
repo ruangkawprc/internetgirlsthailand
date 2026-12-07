@@ -2,7 +2,6 @@ import { useState } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
-import community from "@/assets/workshop-recap/community.jpg.asset.json";
 import everydayAi from "@/assets/workshop-recap/everyday-ai.jpg.asset.json";
 import agentSession from "@/assets/workshop-recap/agent-session.jpg.asset.json";
 import connections from "@/assets/workshop-recap/connections.jpg.asset.json";
@@ -13,7 +12,6 @@ const photos = [
   { asset: connections, alt: "Workshop participants together with the Internet Girls Thailand sign", width: 1152, height: 768 },
   { asset: welcome, alt: "Internet Girls Thailand welcome sign at the workshop", width: 768, height: 960 },
   { asset: agentSession, alt: "A workshop speaker and participants learning with their laptops", width: 1152, height: 768 },
-  { asset: community, alt: "A group photo from GIRLS, COFFEE & AI#1", width: 1152, height: 768 },
 ];
 
 export function WorkshopRecap() {
